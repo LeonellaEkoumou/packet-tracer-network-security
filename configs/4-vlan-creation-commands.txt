@@ -1,0 +1,10 @@
+configure ter
+vlan 10
+name USERS
+exit
+vlan 20
+name SERVERS
+exit 
+vlan 30
+name DMZ
+exit

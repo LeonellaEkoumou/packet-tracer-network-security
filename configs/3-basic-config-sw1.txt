@@ -1,0 +1,22 @@
+enable
+config ter
+hostname SW1
+no ip domain-lookup
+enable secret adm!ndei
+line console 0
+password consoleadm!ndei
+login
+ip domain-name leonella.lab
+username leonella privilege 15 secret voxdei13
+crypto key generate rsa
+2048
+ip ssh version 2
+line vty 0 15
+login local
+transport input ssh
+exit
+service password-encryption
+banner motd 'DO NOT ENTER WITHOUT AUTHORISATION'
+
+
+

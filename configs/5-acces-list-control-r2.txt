@@ -1,0 +1,7 @@
+enable
+configure terminal
+access-list 101 permit tcp 172.16.1.0 0.0.0.255 host 192.168.30.10 eq 80
+access-list 101 deny ip 172.16.1.0 0.0.0.255 192.168.20.0 0.0.0.255
+access-list permit ip any any
+interface g0/0/1
+ip access-group 101 in
